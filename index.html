@@ -13,11 +13,11 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Kumbh Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
-h1,h2,h3,.logo,.num{font-family:'Syne',sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+h1,h2,h3,.logo,.num{font-family:'Syne',sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em}
 a{color:inherit;text-decoration:none}
 .logo{position:fixed;top:0;left:0;width:84px;height:84px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:42px;z-index:30}
 .side{position:fixed;top:0;right:0;width:280px;height:100vh;background:#fff;padding:90px 36px 40px;display:flex;flex-direction:column;z-index:20}
-.side .name{font-family:'Syne';font-weight:700;font-size:26px;margin-bottom:56px}
+.side .name{font-family:'Syne';font-weight:700;font-size:20px;margin-bottom:56px}
 .side nav a{display:block;padding:9px 0;font-weight:600;font-size:17px;transition:.2s}
 .side nav a:hover{color:var(--acc);padding-left:8px}
 .side .foot{margin-top:auto;font-size:13px;color:var(--mute)}
@@ -25,8 +25,8 @@ main{margin-right:280px}
 section{padding:110px 8vw 90px 10vw;border-bottom:1px solid var(--line)}
 .kicker{font-size:14px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
 .kicker b{color:var(--ink);font-weight:600}
-#inicio{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;gap:3vw;align-items:center;padding-top:120px}
-#inicio h1{font-size:clamp(44px,6.2vw,92px);text-transform:uppercase;margin:22px 0 28px}
+#inicio{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);gap:3vw;align-items:center;padding-top:120px}
+#inicio h1{font-size:clamp(30px,3.4vw,54px);text-transform:uppercase;margin:22px 0 28px}
 #inicio h1 em{font-style:normal;color:var(--acc)}
 #inicio p.lead{max-width:430px;color:var(--mute);font-size:18px;margin-bottom:38px}
 .btns{display:flex;gap:14px;flex-wrap:wrap}
@@ -34,12 +34,12 @@ section{padding:110px 8vw 90px 10vw;border-bottom:1px solid var(--line)}
 .btn:hover{background:var(--ink);color:#fff}
 .btn.fill{background:var(--grad);border-color:transparent;color:#fff}
 .btn.fill:hover{background:var(--ink);border-color:var(--ink)}
-.photo{aspect-ratio:4/5;background:#ddd url(foto.jpg) center 15%/cover;border-radius:0 0 0 160px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
-h2{font-size:clamp(32px,4vw,54px);margin:12px 0 44px;text-transform:uppercase}
+.photo{width:100%;min-width:0;aspect-ratio:4/5;background:#ddd url(foto.jpg) center 15%/cover;border-radius:0 0 0 160px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+h2{font-size:clamp(24px,2.6vw,38px);margin:12px 0 44px;text-transform:uppercase}
 h2 em{font-style:normal;color:var(--acc)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
 .stat{background:var(--card);padding:30px 24px;border-top:4px solid;border-image:var(--grad) 1}
-.num{font-size:46px;color:var(--ink)}
+.num{font-size:38px;color:var(--ink)}
 .stat span{display:block;color:var(--mute);font-size:15px;margin-top:8px}
 .about{display:grid;grid-template-columns:1.3fr 1fr;gap:5vw}
 .about p{color:var(--mute);margin-bottom:18px}
@@ -50,14 +50,14 @@ h2 em{font-style:normal;color:var(--acc)}
 .card{background:var(--card);padding:34px 28px;transition:.25s}
 .card:hover{transform:translateY(-6px);box-shadow:0 22px 40px -24px rgba(0,0,0,.3)}
 .card .ic{width:46px;height:46px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:'Syne';font-weight:800;margin-bottom:20px}
-.card h3{font-size:22px;margin-bottom:10px}
+.card h3{font-size:19px;margin-bottom:10px}
 .card p,.card li{color:var(--mute);font-size:15.5px}
 .card ul{margin:10px 0 0 18px}
 .tl{border-left:2px solid var(--line);margin-left:6px}
 .job{position:relative;padding:0 0 36px 32px}
 .job:before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--grad)}
 .job .when{font-size:14px;font-weight:600;color:var(--acc);letter-spacing:.08em;text-transform:uppercase}
-.job h3{font-size:22px;margin:4px 0 2px}
+.job h3{font-size:19px;margin:4px 0 2px}
 .job .co{color:var(--mute);font-size:15.5px}
 .job p{color:var(--mute);margin-top:8px;font-size:15.5px;max-width:640px}
 .edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
@@ -65,7 +65,7 @@ h2 em{font-style:normal;color:var(--acc)}
 .edu b{display:block;font-weight:600}
 .edu span{color:var(--mute);font-size:14px}
 #contacto{border-bottom:0}
-.big{font-family:'Syne';font-weight:800;font-size:clamp(26px,3.6vw,48px);word-break:break-word;margin-bottom:26px}
+.big{font-family:'Syne';font-weight:700;font-size:clamp(20px,2.4vw,34px);word-break:break-word;margin-bottom:26px}
 .big a:hover{color:var(--acc)}
 footer{padding:30px 10vw;color:var(--mute);font-size:14px}
 .menu-btn{display:none}
@@ -79,6 +79,13 @@ footer{padding:30px 10vw;color:var(--mute);font-size:14px}
  section{padding:80px 7vw 64px}
  .logo{width:64px;height:64px;font-size:32px}
 }
+.bw{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);gap:4vw;align-items:center}
+.bw .ph{aspect-ratio:4/5;background:#eee url(foto-bienestar.jpg) center 20%/cover;border-radius:0 0 160px 0}
+.bw .logo-b{display:block;width:min(300px,70%);border-radius:18px;margin-bottom:22px}
+.bw h3{font-size:clamp(20px,2.2vw,30px);margin-bottom:14px}
+.bw p{color:var(--mute);margin-bottom:16px;max-width:560px}
+.bw ul{margin:0 0 24px 18px;color:var(--mute)}
+@media(max-width:1000px){.bw{grid-template-columns:1fr}.bw .ph{max-width:380px}}
 </style>
 </head>
 <body>
@@ -88,7 +95,7 @@ footer{padding:30px 10vw;color:var(--mute);font-size:14px}
   <div class="name">Julixsa Yupanqui</div>
   <nav onclick="document.querySelector('.side').classList.remove('open')">
     <a href="#inicio">Inicio</a><a href="#resultados">Resultados</a><a href="#acerca">Acerca de</a>
-    <a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#experiencia">Experiencia</a>
+    <a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#bienestar">Mi proyecto</a><a href="#experiencia">Experiencia</a>
     <a href="#formacion">Formación</a><a href="#contacto">Contacto</a>
   </nav>
   <div class="foot">© 2026 Julixsa Yupanqui · Lima, Perú</div>
@@ -151,7 +158,23 @@ footer{padding:30px 10vw;color:var(--mute);font-size:14px}
   <div class="cards">
     <div class="card"><h3>Waves de Bilingual Customer Service</h3><p>Procesos masivos de selección por wave con cobertura superior al 100% y Time to Fill promedio de 27 días.</p></div>
     <div class="card"><h3>WhatsApp Business de bienestar</h3><p>Catálogo de beneficios, respuestas rápidas e información 24/7 para reducir consultas repetitivas.</p></div>
+    <div class="card"><h3>Innovación con IA y apps</h3><ul><li>App de sorteo y reconocimientos por aniversario para el evento de fin de año.</li><li>Digitalización de las reservas en RR.HH.</li><li>Participé en Constructoras 2026 (Women Biz), categoría «Construyó con IA»: app con IA para una pyme familiar.</li></ul></div>
     <div class="card"><h3>Eventos con control de presupuesto</h3><p>9 eventos de 2026 ejecutados un 27% por debajo del presupuesto inicial, con 4.4/5 de satisfacción promedio.</p></div>
+  </div>
+</section>
+
+<section id="bienestar">
+  <div class="kicker">Mi proyecto</div>
+  <h2>Bienestar Laboral <em>para TODOS</em></h2>
+  <div class="bw">
+    <div class="ph" role="img" aria-label="Julixsa Yupanqui"></div>
+    <div>
+      <img class="logo-b" src="logo-bienestar.png" alt="Bienestar Laboral para TODOS">
+      <h3>Para mentes inquietas del mundo corporativo</h3>
+      <p>Un espacio de contenido con ideas prácticas para construir mejores lugares para trabajar.</p>
+      <ul><li>Clima y cultura organizacional</li><li>Experiencia del colaborador (EX)</li><li>Normativa laboral peruana explicada de forma clara</li></ul>
+      <div class="btns"><a class="btn fill" href="https://www.linkedin.com/company/bienestar-laboral-para-todos" target="_blank" rel="noopener">Síguenos en LinkedIn</a></div>
+    </div>
   </div>
 </section>
 
@@ -177,6 +200,7 @@ footer{padding:30px 10vw;color:var(--mute);font-size:14px}
     <div><b>IA aplicada a la Productividad</b><span>Universidad del Pacífico · 2026</span></div>
     <div><b>Colaboración y Comunicación Estratégica</b><span>IE University · 2026</span></div>
     <div><b>Constructoras 2026, «Construyó con IA»</b><span>Women Biz · 2026</span></div>
+    <div><b>Personal Branding</b><span>CIDE PUCP</span></div>
     <div><b>Employee Experience</b><span>Pacífico Business School · 2022</span></div>
     <div><b>Endomarketing</b><span>UPC · 2022</span></div>
     <div><b>Prevención, Fiscalización y Control de SST (Ley 29783)</b><span>Universidad Nacional de Piura · 2022</span></div>
